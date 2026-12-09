@@ -232,6 +232,8 @@ section{background:var(--bg);color:var(--fg);padding-block:var(--section-pad);sc
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .hero{background:var(--bg);color:var(--fg)}
+.brand{display:inline-flex;align-items:center;gap:8px}
+.sm-badge{width:30px;height:30px;margin:-4px 0}
 .npat-link{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
 .npat-link:hover span{text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:4px}
 .npat-link .npat-mark{flex:none}
@@ -240,7 +242,7 @@ section{background:var(--bg);color:var(--fg);padding-block:var(--section-pad);sc
 <body>
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="#top">StoryMining</a>
+    <a class="brand" href="#top"><img class="sm-badge" src="assets/npat-badge-storymining.svg" alt="" width="30" height="30">StoryMining</a>
     <nav class="nav-links" aria-label="Site">
       <a class="other" href="index.html">For individuals</a>
       <a class="current" href="#top" aria-current="page">For teams</a>

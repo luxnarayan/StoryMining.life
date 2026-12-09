@@ -232,6 +232,9 @@ section{background:var(--bg);color:var(--fg);padding-block:var(--section-pad);sc
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .hero{background:var(--bg);color:var(--fg)}
+.brand{display:inline-flex;align-items:center;gap:8px}
+.npat-blocks{width:260px;max-width:100%;height:auto;margin-bottom:var(--space-16)}
+.sm-badge{width:30px;height:30px;margin:-4px 0}
 .npat-link{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
 .npat-link:hover span{text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:4px}
 .npat-link .npat-mark{flex:none}
@@ -240,7 +243,7 @@ section{background:var(--bg);color:var(--fg);padding-block:var(--section-pad);sc
 <body>
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="#top">StoryMining</a>
+    <a class="brand" href="#top"><img class="sm-badge" src="assets/npat-badge-storymining.svg" alt="" width="30" height="30">StoryMining</a>
     <nav class="nav-links" aria-label="Site">
       <a class="current" href="#top" aria-current="page">For individuals</a>
       <a class="other" href="teams.html">For teams <span aria-hidden="true">→</span></a>
@@ -417,7 +420,7 @@ section{background:var(--bg);color:var(--fg);padding-block:var(--section-pad);sc
         <div class="grid grid-3 aboutgrid">
           <div class="cell"><h3>TED</h3><p>The talk on what obituaries reveal about living well. Watched more than two million times.</p></div>
           <div class="cell"><h3>Stage</h3><p>Years speaking from stages, plus a handful of open mics, one of them at the Comedy Cellar, all hunting the same thing: the one detail that makes a room lean in.</p></div>
-          <div class="cell"><h3>The book</h3><p>Name, Place, Animal, Thing, an Amazon bestseller. This page is the method inside it, turned into a workshop. <a class="link" target="_blank" rel="noopener" href="https://npat.life">Play the game at npat.life <span aria-hidden="true">→</span></a></p></div>
+          <div class="cell"><img class="npat-blocks" src="assets/npat-logo.svg" alt="Name, Place, Animal, Thing" width="260" height="83"><h3>The book</h3><p>Name, Place, Animal, Thing, an Amazon bestseller. This page is the method inside it, turned into a workshop. <a class="link" target="_blank" rel="noopener" href="https://npat.life">Play the game at npat.life <span aria-hidden="true">→</span></a></p></div>
         </div>
         <p style="margin:var(--space-32) 0 0"><a target="_blank" rel="noopener" class="link" href="https://luxnarayan.com">The talk, the stand-up and more at luxnarayan.com <span aria-hidden="true">→</span></a></p>
       </div>
