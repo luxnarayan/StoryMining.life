@@ -237,6 +237,15 @@ section{background:var(--bg);color:var(--fg);padding-block:var(--section-pad);sc
 .npat-link{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
 .npat-link:hover span{text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:4px}
 .npat-link .npat-mark{flex:none}
+.nl-form{display:flex;flex-direction:column;gap:10px;margin-top:var(--space-40);max-width:640px}
+.nl-form label{font-size:var(--text-small);font-weight:600}
+.nl-row{display:flex;flex-wrap:wrap;gap:12px}
+.nl-row input{flex:1 1 260px;min-height:56px;padding:0 22px;border:1px solid var(--fg);border-radius:999px;background:transparent;color:var(--fg);font:inherit;font-size:1rem}
+.nl-row input::placeholder{color:var(--muted)}
+.nl-row input:focus{outline:3px solid var(--blue);outline-offset:2px}
+.nl-row .btn{border:0;cursor:pointer;min-height:56px;font-family:inherit}
+.nl-note{margin:0;font-size:var(--text-small);color:var(--muted)}
+.cell .nl-form{margin-top:var(--space-16)}
 </style>
 </head>
 <body>
@@ -427,7 +436,12 @@ section{background:var(--bg);color:var(--fg);padding-block:var(--section-pad);sc
       <a target="_blank" rel="noopener" class="btn btn-lg" href="https://tidycal.com/lux/30min">Book a conversation</a>
     </div>
     <p class="cta-note" style="margin-top:var(--space-32)">Prefer to message first? <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/luxnarayan/">Find me on LinkedIn</a>.</p>
-    <p class="cta-note" style="margin-top:var(--space-16)">Not ready to talk yet? <a target="_blank" rel="noopener" href="https://npat.substack.com/">Get the newsletter</a>.</p>
+    <p class="cta-note" style="margin-top:var(--space-16)">Not ready to talk yet? Get the free newsletter: ways to mine your own life for stories, and first word on new workshops.</p>
+    <form class="nl-form" action="https://npat.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+      <label for="nl-smt">Your email</label>
+      <div class="nl-row"><input id="nl-smt" type="email" name="email" required placeholder="you@example.com" autocomplete="email"><button class="btn" type="submit">Subscribe</button></div>
+      <p class="nl-note">Free. Unsubscribe any time.</p>
+    </form>
     <p class="cta-note" style="margin-top:var(--space-16)"><a href="index.html">← Looking to learn this for yourself? See the individuals page</a></p>
   </div>
 </section>
