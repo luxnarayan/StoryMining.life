@@ -232,6 +232,9 @@ section{background:var(--bg);color:var(--fg);padding-block:var(--section-pad);sc
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .hero{background:var(--bg);color:var(--fg)}
+.npat-link{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.npat-link:hover span{text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:4px}
+.npat-link .npat-mark{flex:none}
 </style>
 </head>
 <body>
@@ -431,7 +434,7 @@ section{background:var(--bg);color:var(--fg);padding-block:var(--section-pad);sc
 
 <footer class="footer on-ink">
   <div class="wrap footer-inner">
-    <p>StoryMining · Name, Place, Animal, Thing</p>
+    <p class="npat-from"><a class="npat-link" href="https://npat.life" target="_blank" rel="noopener"><svg class="npat-mark" viewBox="0 0 64 64" width="18" height="18" aria-hidden="true" focusable="false"><rect width="30" height="30" rx="7" fill="#F5A623"/><rect x="34" width="30" height="30" rx="7" fill="#2E9B4E"/><rect y="34" width="30" height="30" rx="7" fill="#7B5BD6"/><rect x="34" y="34" width="30" height="30" rx="7" fill="#E63E34"/></svg><span>StoryMining is part of the world of <em>Name, Place, Animal, Thing</em>. Come play at npat.life</span> <span aria-hidden="true">→</span></a></p>
     <p class="footer-links">
       <a class="link" href="index.html">For individuals <span aria-hidden="true">→</span></a>
       <a target="_blank" rel="noopener" class="link" href="https://npat.substack.com/">Newsletter <span aria-hidden="true">→</span></a>
