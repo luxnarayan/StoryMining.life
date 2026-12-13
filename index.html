@@ -60,6 +60,8 @@ section.alt{background:var(--paper-2)}
 .step{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px}
 .step b{display:block;font:600 23px/1.15 var(--serif);margin:6px 0 6px}
 .step p{margin:0;font-size:15px;line-height:1.5;color:#4a4134}
+.step .ic{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;color:#fff;margin:0 0 14px;background:var(--gold-d);box-shadow:0 3px 0 rgba(0,0,0,.14);transform:rotate(-3deg)}.step .ic svg{width:30px;height:30px}
+.step:nth-child(1) .ic{background:#F5A623;transform:rotate(-4deg)}.step:nth-child(2) .ic{background:#2E9B4E;transform:rotate(3deg)}.step:nth-child(3) .ic{background:#7B5BD6;transform:rotate(-2deg)}.step:nth-child(4) .ic{background:#E63E34;transform:rotate(4deg)}.step:nth-child(5) .ic{background:var(--ink);transform:rotate(-3deg)}
 .step .n{font-size:12px;font-weight:800;color:var(--gold-d);letter-spacing:.08em}
 @media (max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.steps{grid-template-columns:1fr}}
@@ -153,11 +155,11 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
     <h2>From half a sentence to the story you tell.</h2>
     <p class="lead">You know more stories than you think.</p>
     <div class="steps">
-      <div class="step"><span class="n">01</span><b>Map your chapters</b><p>The big stretches of your life.</p></div>
-      <div class="step"><span class="n">02</span><b>Dig up memories</b><p>Half a sentence is enough.</p></div>
-      <div class="step"><span class="n">03</span><b>Is there a story here?</b><p>See its shape and where it turns.</p></div>
-      <div class="step"><span class="n">04</span><b>Polish it</b><p>In your own words. It never adds a line.</p></div>
-      <div class="step"><span class="n">05</span><b>Use it</b><p>A LinkedIn post, a toast, an interview? It finds the story that fits.</p></div>
+      <div class="step"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z"/><path d="M9 4v13.5M15 6.5V20"/></svg></span><span class="n">01</span><b>Map your chapters</b><p>The big stretches of your life.</p></div>
+      <div class="step"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 4.2c4.2-1.6 8.8-.6 11.3 1.9s3.5 7.1 1.9 11.3"/><path d="M3.5 20.5 15.5 8.5"/></svg></span><span class="n">02</span><b>Dig up memories</b><p>Half a sentence is enough.</p></div>
+      <div class="step"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/><path d="M8 11.5c1-2 2-2 3-1s2 1 3-1" /></svg></span><span class="n">03</span><b>Is there a story here?</b><p>See its shape and where it turns.</p></div>
+      <div class="step"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4.5-1L19 8.5 15.5 5 5 15.5Z"/><path d="M13.5 7 17 10.5"/></svg></span><span class="n">04</span><b>Polish it</b><p>In your own words. It never adds a line.</p></div>
+      <div class="step"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4Z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><span class="n">05</span><b>Use it</b><p>A LinkedIn post, a toast, an interview? It finds the story that fits.</p></div>
     </div>
   </div>
 </section>
