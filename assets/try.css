@@ -34,7 +34,7 @@
 .smt-dig{font-weight:700;font-size:16px}
 .smt-why{margin:8px 0 0;line-height:1.45}
 .smt-k{margin:16px 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--smt-gold-d)}
-.smt-curve{position:relative}.smt-curve svg{display:block;width:100%;height:auto;overflow:visible}
+.smt-curve{position:relative;max-width:420px;margin:0 auto}.smt-curve svg{display:block;width:100%;height:auto;overflow:visible}
 .smt-role{margin:0 0 4px;font-weight:700;font-size:14px;min-height:20px}
 .smt-ax{font:600 9px Inter,sans-serif;fill:#a59c8a;letter-spacing:.04em;text-transform:uppercase}
 .smt-mid{stroke:#d8cdb8;stroke-width:1;stroke-dasharray:3 4}
