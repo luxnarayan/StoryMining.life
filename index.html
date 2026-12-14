@@ -103,14 +103,21 @@ section.alt{background:var(--paper-2)}
 .nl-box small{display:block;margin:10px 0 0;font-size:13px;color:var(--dim)}
 @media (max-width:900px){.app .wrap{grid-template-columns:minmax(0,1fr)}}
 /* workshops */
-.ws{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:40px 0 0}
+.ws{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:40px 0 0}
 .w{display:flex;flex-direction:column;border-radius:20px;padding:22px;background:var(--card);border:1.5px solid var(--line)}
 .w .meta{font-size:13px;font-weight:700;color:var(--gold-d);letter-spacing:.04em}
 .w h3{font-size:28px;margin:8px 0 8px}.w p{margin:0 0 16px;font-size:15.5px;line-height:1.55}
 .w a.go{margin-top:auto;font-weight:700;text-decoration:underline;text-underline-offset:4px}
-@media (max-width:900px){.ws{grid-template-columns:1fr}}
+@media (max-width:1100px){.ws{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:600px){.ws{grid-template-columns:1fr}}
 /* about */
-.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px}
+.about blockquote{max-width:24em}
+.faces{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
+.face{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}
+.face img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block;margin-bottom:8px;transition:transform .2s}
+.face:hover img{transform:translateY(-3px)}
+.face b{font:600 19px var(--serif)}.face span{font-size:15px;line-height:1.4;color:#4a4134}
+.about .credit{font-size:12px;color:#8a7f6e;margin:14px 0 0}
+@media (max-width:900px){.faces{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .about blockquote{margin:0;font:500 clamp(26px,1.6vw + 16px,38px)/1.25 var(--serif)}
 .about blockquote em{color:var(--gold-d)}
 .creds{display:grid;gap:14px}.cred{padding:0 0 14px;border-bottom:1px solid var(--line)}.cred b{display:block;font:600 21px var(--serif)}.cred span{font-size:15px;color:#4a4134}
@@ -203,12 +210,13 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 
 <section class="s" id="workshops">
   <div class="wrap">
-    <p class="lbl">Workshops</p>
+    <p class="lbl">Live with Lux</p>
     <h2>The app finds the stories. The workshop teaches you to tell them.</h2>
-    <p class="lead">Live with Lux, on Maven.</p>
+    <p class="lead">Live with Lux, most Sundays, starting January. On Substack, on Maven, and with your team.</p>
     <div class="ws">
-      <div class="w"><span class="meta">Free · 1 hour · Recording</span><h3>The Lightning Session</h3><p>One memory to a sixty-second story.</p><a class="go" href="https://maven.com/p/4b8907/story-mining-human-told-ai-shaped-find-stories-you-forgot">Watch on Maven →</a></div>
-      <div class="w"><span class="meta">$300 · 3 hours · 2027 dates coming soon</span><h3>The full workshop</h3><p>Leave with stories you can tell on Monday. <a href="#app">Newsletter readers get $50 off.</a></p><a class="go" href="https://maven.com/lux-narayan/storymining">See it on Maven →</a></div>
+      <div class="w"><span class="meta">Free · Substack · 1st and 3rd Sundays, 11 AM Eastern</span><h3>Live at 11</h3><p>Bring a memory. Leave with a story.</p><a class="go" href="https://npat.substack.com">Get the link →</a></div>
+      <div class="w"><span class="meta">Free · Maven · 2nd Sunday · 45 minutes</span><h3>Lightning lesson</h3><p>One memory to a sixty-second story.</p><a class="go" href="https://maven.com/p/4b8907/story-mining-human-told-ai-shaped-find-stories-you-forgot">See it on Maven →</a></div>
+      <div class="w"><span class="meta">$300 · Maven · 3 hours</span><h3>The full workshop</h3><p>Leave with stories you can tell on Monday. <a href="#app">Newsletter readers get $50 off.</a></p><a class="go" href="https://maven.com/lux-narayan/storymining">See it on Maven →</a></div>
       <div class="w"><span class="meta">For client-facing teams</span><h3>StoryMining for teams</h3><p>Clients remember stories. Help your people find theirs.</p><a class="go" href="teams.html">See the team workshop →</a></div>
     </div>
   </div>
@@ -216,17 +224,15 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 
 <section class="s alt about" id="about">
   <div class="wrap">
-    <div>
-      <p class="lbl">Who's behind it</p>
-      <blockquote>Mining my own stories turned up one thread: my work is getting a room to react.</blockquote>
-      <p class="lead" style="margin-top:20px">I'm Lux Narayan, a co-founder at StreamAlive. Every method in StoryMining, I used on myself first.</p>
+    <p class="lbl">Who's behind it</p>
+    <blockquote>Mining my own stories turned up one thread: my work is getting a room to react.</blockquote>
+    <div class="faces">
+      <a class="face" href="https://luxnarayan.com"><img src="assets/about-lux.jpg" alt="Lux Narayan" loading="lazy" width="640" height="480"><b>Lux Narayan</b><span>Co-founder at StreamAlive. I tried every method here on myself first.</span></a>
+      <a class="face" href="https://www.ted.com/talks/lux_narayan_what_i_learned_from_2_000_obituaries"><img src="assets/about-ted.jpg" alt="Lux on the TED stage" loading="lazy" width="640" height="480"><b>TED</b><span>What 2,000 obituaries taught me. 2M+ views.</span></a>
+      <a class="face" href="https://www.youtube.com/watch?v=nMrwt_ZaDq4"><img src="assets/about-cellar.jpg" alt="Lux on stage at the Comedy Cellar" loading="lazy" width="640" height="480"><b>Comedy Cellar</b><span>A few open mics, one of them here.</span></a>
+      <a class="face" href="https://geni.us/NPAT"><img src="assets/about-book.jpg" alt="The book Name, Place, Animal, Thing" loading="lazy" width="640" height="480"><b>The book</b><span>Name, Place, Animal, Thing, where StoryMining started.</span></a>
     </div>
-    <div class="creds">
-      <div class="cred"><b>TED</b><span>What obituaries reveal about living well. 2M+ views.</span></div>
-      <div class="cred"><b>Stage</b><span>Years of talks, a few open mics, one at the Comedy Cellar.</span></div>
-      <div class="cred"><b>Name, Place, Animal, Thing</b><span>The book StoryMining grew out of.</span></div>
-      <div class="cred"><a href="https://luxnarayan.com">The talk, the stand-up and more at luxnarayan.com →</a></div>
-    </div>
+    <p class="credit">TED photo: Ryan Lash</p>
   </div>
 </section>
 </main>
