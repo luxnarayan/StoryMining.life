@@ -146,6 +146,21 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 .w .price{margin-top:auto;font:600 26px var(--serif)}.w .price small{display:block;font:500 14px var(--sans,Inter,system-ui,sans-serif);color:#6b604f;margin-top:4px}
 .founding{margin:22px 0 0;font-size:16px}.founding a{font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .t-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}.t-alt{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.ws.two{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:900px){.ws.two{grid-template-columns:1fr}}
+.mail{margin:28px 0 0;background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px 22px}
+.mail summary{cursor:pointer;font-size:16px;list-style:none}.mail summary::-webkit-details-marker{display:none}
+.mail summary b{text-decoration:underline;text-underline-offset:4px;margin-left:4px}
+.mail[open] summary{margin-bottom:16px}
+.mailf fieldset{border:0;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px 20px}.mailf legend{font-weight:700;font-size:14px;margin-bottom:6px;padding:0}
+.mailf label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:#4a4134}
+.mailf fieldset label{flex-direction:row;align-items:center;gap:6px;font-weight:500;color:var(--ink)}
+.mailf .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:0 0 12px}
+.mailf .wide{margin:0 0 12px}
+.mailf input:not([type=radio]),.mailf select,.mailf textarea{font:400 16px/1.45 var(--sans);padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%}
+.mailf textarea{font-size:15px;resize:vertical}
+.mbtn{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}.mbtn button{border:0;cursor:pointer;font-family:var(--sans)}
+#mDone{font-size:14px;color:#2E9B4E;font-weight:700}
+.mailf [hidden]{display:none}
 </style>
 </head>
 <body id="top">
@@ -234,6 +249,18 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
   </div>
 </section>
 
+<section class="s" id="bring">
+  <div class="wrap">
+    <p class="lbl">If you bring it</p>
+    <h2>You go first.</h2>
+    <p class="lead">Lux coaches you for 15 minutes beforehand, so you open the session with a story of your own. Your team follows your lead.</p>
+    <div class="ws two">
+      <div class="w"><span class="meta">After the session</span><h3>A keepsake</h3><p>The team board as a one-page picture: where everyone came from, a line from each story. Yours to share on Slack or LinkedIn.</p></div>
+      <div class="w"><span class="meta">At the end</span><h3>A thank-you</h3><p>The session closes with your team thanking the person who brought it. That's you.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="s alt">
   <div class="wrap">
     <p class="lbl">Formats</p>
@@ -245,6 +272,35 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
     </div>
     <p class="founding">Founding offer: the first 5 teams get the team session for $1,000 (₹40,000 in India). Booking for several teams? <a href="https://tidycal.com/lux/30min">Let's talk.</a></p>
     <p class="founding"><a href="https://npat.life/team.html">Try a free 15-minute round at your next team meeting &rarr;</a></p>
+    <details class="mail" id="email">
+      <summary>Need to tell someone first? <b>Write the email for me</b></summary>
+      <form class="mailf" autocomplete="off" onsubmit="return false">
+        <fieldset><legend>Who's it to?</legend>
+          <label><input type="radio" name="to" value="boss" checked> My manager</label>
+          <label><input type="radio" name="to" value="peer"> A colleague (L&amp;D, HR, another team lead)</label>
+          <label><input type="radio" name="to" value="team"> My team</label>
+        </fieldset>
+        <div class="row">
+          <label>Their name<input id="mName" placeholder="Priya"></label>
+          <label>Your team<input id="mTeam" placeholder="the design team"></label>
+          <label>When<input id="mWhen" placeholder="March"></label>
+        </div>
+        <div class="row">
+          <label>Format<select id="mFmt"><option value="team">Team session, 60 min, up to 15</option><option value="dept">Department session, 90 min, 16 to 40</option><option value="half">Full workshop, half-day</option></select></label>
+          <label>Team is mostly in<select id="mWhere"><option value="us">The US or elsewhere</option><option value="in">India</option></select></label>
+        </div>
+        <label class="wide">Why<select id="mWhy">
+          <option value="we're split between the office and home and rarely get time together">We're split between the office and home</option>
+          <option value="new people have joined and we barely know each other">New people have joined</option>
+          <option value="we're kicking off the year">We're kicking off the year</option>
+          <option value="it would make a great start to our offsite">It's for our offsite</option>
+          <option value="other">Something else…</option>
+        </select></label>
+        <label class="wide" id="mOtherW" hidden>In your words<input id="mOther" placeholder="we've had a tough quarter and could use a lift"></label>
+        <label class="wide">Your email<textarea id="mOut" rows="14"></textarea></label>
+        <div class="mbtn"><button type="button" class="pill" id="mCopy">Copy the email</button><a class="t-alt" id="mOpen" href="#">Open in my email app &rarr;</a><span id="mDone" aria-live="polite"></span></div>
+      </form>
+    </details>
     </div>
   </div>
 </section>
@@ -329,6 +385,46 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
     var el = document.getElementById(decodeURIComponent(a.hash.slice(1)));
     if (!el) return;
     e.preventDefault(); glide(el, a.hash);
+  });
+})();
+</script>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)}, f=document.querySelector('.mailf'); if(!f) return;
+  var P={team:{len:'60-minute',us:'$1,500 for up to 15 people, or $1,000 as one of the first 5 teams',in:'₹60,000 for up to 15 people, or ₹40,000 as one of the first 5 teams'},
+         dept:{len:'90-minute',us:'$3,000 for 16 to 40 people',in:'₹1,20,000 for 16 to 40 people'},
+         half:{len:'half-day',us:'from $5,000',in:'from ₹1,75,000'}};
+  function v(id,d){var x=$(id).value.trim();return x||d;}
+  function build(){
+    var to=(f.querySelector('input[name=to]:checked')||{}).value||'boss';
+    var name=v('mName',''), team=v('mTeam','my team'), when=v('mWhen','the next few weeks');
+    var fm=P[$('mFmt').value], cost=fm[$('mWhere').value];
+    var why=$('mWhy').value; $('mOtherW').hidden=why!=='other'; if(why==='other') why=v('mOther','I think it would do us good');
+    var hi='Hi'+(name?' '+name:'')+',';
+    var what='It\'s a '+fm.len+' session where everyone finds a story from their own life and tells it to the team. It works in the office and on Zoom together, so the people at home take part as fully as the people in the room.';
+    var lux='Lux Narayan runs it himself, and he\'s good. His TED talk has 2M+ views, he wrote the book the method comes from, he\'s a comedian, and he co-founded StreamAlive, which has been the #1 featured app in Zoom\'s employee engagement category. The session runs on it.';
+    var link='Details: https://storymining.life/teams';
+    var subj, body;
+    if(to==='boss'){
+      subj='A team session I\'d like to run: StoryMining with Lux Narayan';
+      body=[hi,'I\'d like to run a StoryMining session for '+team+' in '+when+', because '+why+'.',what,lux,'It costs '+cost+'. '+link,'Shall I go ahead?'];
+    } else if(to==='peer'){
+      subj='Something I\'m bringing to '+team+': StoryMining with Lux Narayan';
+      body=[hi,'I\'m planning a StoryMining session for '+team+' in '+when+', because '+why+'. Sharing it in case it\'s useful for other teams too.',what,lux,'It costs '+cost+'. '+link,'Happy to tell you how it goes, or to set up a call with Lux.'];
+    } else {
+      subj='Coming up: a StoryMining session with Lux Narayan';
+      body=['Hi all,','We\'re doing a StoryMining session in '+when+', because '+why+'.',what,lux,'Nothing to prepare. Bring yourself, and maybe a place you haven\'t thought about in years.'];
+    }
+    $('mOut').value=body.join('\n\n');
+    $('mOpen').href='mailto:?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent($('mOut').value);
+    $('mOut').dataset.subj=subj;
+  }
+  f.addEventListener('change',function(e){if(e.target.id!=='mOut')build()}); build();
+  $('mOut').addEventListener('input',function(){ $('mOpen').href='mailto:?subject='+encodeURIComponent(this.dataset.subj||'')+'&body='+encodeURIComponent(this.value); });
+  ['mName','mTeam','mWhen','mOther'].forEach(function(i){$(i).addEventListener('input',build)});
+  $('mCopy').addEventListener('click',function(){
+    var t='Subject: '+($('mOut').dataset.subj||'')+'\n\n'+$('mOut').value, done=function(){$('mDone').textContent='Copied.';setTimeout(function(){$('mDone').textContent=''},2500)};
+    if(navigator.clipboard) navigator.clipboard.writeText(t).then(done,function(){$('mOut').select();document.execCommand('copy');done()}); else {$('mOut').select();document.execCommand('copy');done()}
   });
 })();
 </script>
