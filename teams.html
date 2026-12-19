@@ -72,6 +72,8 @@ section.alt{background:var(--paper-2)}
 .step .ic{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;color:#fff;margin:0 0 14px;background:var(--gold-d);box-shadow:0 3px 0 rgba(0,0,0,.14);transform:rotate(-3deg)}.step .ic svg{width:30px;height:30px}
 .step:nth-child(1) .ic{background:#F5A623;transform:rotate(-4deg)}.step:nth-child(2) .ic{background:#2E9B4E;transform:rotate(3deg)}.step:nth-child(3) .ic{background:#7B5BD6;transform:rotate(-2deg)}.step:nth-child(4) .ic{background:#E63E34;transform:rotate(4deg)}.step:nth-child(5) .ic{background:var(--ink);transform:rotate(-3deg)}
 .step .n{font-size:12px;font-weight:800;color:var(--gold-d);letter-spacing:.08em}
+.step .ic{width:46px;height:46px;border-radius:14px;margin-bottom:12px}.step .ic svg{width:24px;height:24px}
+@media (max-width:900px){.step{display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:14px;align-items:start;padding:16px}.step .ic{grid-row:1/span 3;width:42px;height:42px;border-radius:12px;margin:2px 0 0}.step .ic svg{width:22px;height:22px}.step .n,.step b,.step p{grid-column:2}.step b{margin:2px 0 4px;font-size:22px}}
 @media (max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.steps{grid-template-columns:1fr}}
 /* four sides */
@@ -150,11 +152,15 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 .credit{font-size:12px;color:#7a6f5e;margin:14px 0 0}
 .w .price{margin-top:auto;font:600 26px var(--serif)}.w .price small{display:block;font:500 14px var(--sans,Inter,system-ui,sans-serif);color:#6b604f;margin-top:4px}
 .founding{margin:22px 0 0;font-size:16px}.founding a{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.ws.one{grid-template-columns:minmax(0,560px)}.ws.one .w p:last-child{margin-bottom:0}
+.founding{padding:14px 18px;border-radius:16px;background:color-mix(in srgb,var(--gold) 12%,#fff);border:1.5px solid color-mix(in srgb,var(--gold) 45%,#fff)}.founding b{color:var(--gold-d)}
+.t-cta.free{margin-top:18px}.pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);white-space:normal;text-align:center;line-height:1.35}.pill.ghost:hover{background:var(--ink);color:#FBF6EA}
 .t-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}.t-alt{font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .ws.two{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:900px){.ws.two{grid-template-columns:1fr}}
 .mail{margin:28px 0 0;background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px 22px}
 .mail summary{cursor:pointer;font-size:16px;list-style:none}.mail summary::-webkit-details-marker{display:none}
-.mail summary b{text-decoration:underline;text-underline-offset:4px;margin-left:4px}
+.mail{margin-top:18px;padding:16px 20px}.mail summary{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px}
+.mail summary b{color:var(--gold-d);white-space:nowrap}.mail summary b::after{content:" \203A";display:inline-block;margin-left:2px;transition:transform .15s}.mail[open] summary b::after{transform:rotate(90deg)}
 .mail[open] summary{margin-bottom:16px}
 .mailf fieldset{border:0;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px 20px}.mailf legend{font-weight:700;font-size:14px;margin-bottom:6px;padding:0}
 .mailf label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:#4a4134}
@@ -259,9 +265,8 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
     <p class="lbl">If you bring it</p>
     <h2>You go first. <span class="opt">Optional</span></h2>
     <p class="lead">Want to open with a story of your own? Lux coaches you for 15 minutes beforehand. If you'd rather sit back, Lux opens and your team takes it from there.</p>
-    <div class="ws two">
+    <div class="ws one">
       <div class="w"><span class="meta">After the session</span><h3>A keepsake</h3><p>The team board as a one-page picture: where everyone came from, a line from each story. Yours to share on Slack or LinkedIn.</p></div>
-      <div class="w"><span class="meta">At the end</span><h3>A thank-you</h3><p>The session closes with your team thanking the person who brought it. That's you.</p></div>
     </div>
   </div>
 </section>
@@ -275,8 +280,8 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
       <div class="w"><span class="meta">90 minutes · 16 to 40 people</span><h3>Department session</h3><p>Several teams, mixed into new pairs.</p><span class="price">$3,000<small>Teams in India: ₹1,20,000</small></span></div>
       <div class="w"><span class="meta">Half-day</span><h3>The full workshop</h3><p>The team round, then deeper stories. For client-facing teams, the second half is <a href="#clients">client stories</a>.</p><span class="price">From $5,000<small>Teams in India: from ₹1,75,000</small></span></div>
     </div>
-    <p class="founding">Founding offer: the first 5 teams get the team session for $1,000 (₹40,000 in India). Booking for several teams? <a href="https://tidycal.com/lux/30min">Let's talk.</a></p>
-    <p class="founding"><a href="https://npat.life/team.html">Try a free 15-minute round at your next team meeting &rarr;</a></p>
+    <p class="founding"><b>Founding offer:</b> the first 5 teams get the team session for $1,000 (₹40,000 in India). Booking for several teams? <a href="https://tidycal.com/lux/30min">Let's talk.</a></p>
+    <div class="t-cta free"><a class="pill ghost" href="https://npat.life/team.html">Try a free 15-minute round at your next team meeting &rarr;</a></div>
     <details class="mail" id="email">
       <summary>Need to tell someone first? <b>Write the email for me</b></summary>
       <form class="mailf" autocomplete="off" onsubmit="return false">
