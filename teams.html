@@ -42,7 +42,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;margin:0}
 .nav-l a{text-decoration:none;color:#4a4134}.nav-l a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 .pill{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:var(--ink);color:#FBF6EA;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
 .pill:hover{background:#000}
-@media (max-width:860px){.nav-l{display:none}.nav .pill{margin-left:auto}}
+@media (max-width:860px){.nav .wrap{flex-wrap:wrap;height:auto;gap:0 12px;padding-top:10px}.nav .pill{margin-left:auto;padding:9px 14px;font-size:14px}.nav-l{order:3;flex:0 0 100%;margin:0;gap:20px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding:8px 0 10px;font-size:14px}.nav-l::-webkit-scrollbar{display:none}main [id]{scroll-margin-top:104px}}
 /* hero */
 .hero{padding:clamp(40px,6vw,80px) 0 clamp(56px,7vw,96px)}
 .hero .wrap{display:grid;grid-template-columns:1fr minmax(0,500px);gap:clamp(28px,5vw,64px);align-items:center}
