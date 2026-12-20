@@ -166,11 +166,12 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 @media (max-width:800px){.pair{grid-template-columns:minmax(0,1fr)}}
 .howline{margin:20px 0 0;max-width:620px;font-size:15px;line-height:1.55;color:var(--dim)}
 .fmt{margin:14px 0 0;font-size:15px;line-height:1.5;color:var(--dim);max-width:34em}
-.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:32px 0 0}
-.q{margin:0;display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:20px;background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--gold)}
-.q blockquote{margin:0;font:500 clamp(21px,.8vw + 15px,26px)/1.4 var(--serif);color:var(--ink)}
+.quotes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin:32px 0 0}
+.q{grid-column:span 2;margin:0;display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:20px;background:var(--card);border:1.5px solid var(--line)}
+.q.big{grid-column:span 3;border-left:6px solid var(--gold)}
+.q blockquote{margin:0;font:500 19px/1.4 var(--serif);color:var(--ink)}.q.big blockquote{font-size:clamp(21px,.8vw + 15px,26px)}
 .q figcaption{margin-top:auto;font-size:14px;line-height:1.4;color:var(--dim)}.q figcaption b{display:block;color:var(--ink);font-size:15px}
-@media (max-width:900px){.quotes{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.quotes{grid-template-columns:minmax(0,1fr);gap:12px}.q,.q.big{grid-column:auto;padding:16px 18px;gap:10px}.q blockquote{font-size:18px}.q.big blockquote{font-size:20px}}
 .sign{margin:28px 0 0}.sign a{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--gold);background:#FFF6DA;color:var(--gold-d);font-size:15px;font-weight:700;line-height:1.4;text-decoration:none}.sign a:hover{background:var(--gold);color:#fff}.sign span{font-size:18px}
 #clients{scroll-margin-top:84px}@media (max-width:860px){#clients{scroll-margin-top:110px}}
 </style>
@@ -309,8 +310,11 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
     </div>
     <p class="credit">TED photo: Ryan Lash</p>
     <div class="quotes">
-      <figure class="q"><blockquote>&ldquo;I produce tons of webinars a year, and Lux's was the only one where the chat outran the speaker.&rdquo;</blockquote><figcaption><b>Sandra Masters</b><span>Webinar Producer, Training Magazine</span></figcaption></figure>
-      <figure class="q"><blockquote>&ldquo;He got every student involved — even the ones who'd rather listen than speak — by weaving in quizzes and quick questions that kept the whole room glued to the screen.&rdquo;</blockquote><figcaption><b>Prof. Sanjay Verma</b><span>IIM Ahmedabad</span></figcaption></figure>
+      <figure class="q big"><blockquote>&ldquo;I produce tons of webinars a year, and Lux's was the only one where the chat outran the speaker.&rdquo;</blockquote><figcaption><b>Sandra Masters</b><span>Webinar Producer, Training Magazine</span></figcaption></figure>
+      <figure class="q big"><blockquote>&ldquo;He got every student involved — even the ones who'd rather listen than speak — by weaving in quizzes and quick questions that kept the whole room glued to the screen.&rdquo;</blockquote><figcaption><b>Prof. Sanjay Verma</b><span>IIM Ahmedabad</span></figcaption></figure>
+      <figure class="q"><blockquote>&ldquo;I believe all of us have stories as humans and our stories shape us and our experiences. There is an art of discovering and polishing those, and Lux teaches exactly both.&rdquo;</blockquote><figcaption><b>Nav</b><span>Product Manager, Blue Cross · StoryMining workshop, Dec 2026</span></figcaption></figure>
+      <figure class="q"><blockquote>&ldquo;Lux is awesome. The course and the platform are well thought out and structured.&rdquo;</blockquote><figcaption><b>Rama</b><span>Engineer, space company · StoryMining workshop, Dec 2026</span></figcaption></figure>
+      <figure class="q"><blockquote>&ldquo;What makes it stand out is… how it blends tech tools with practical storytelling techniques.&rdquo;</blockquote><figcaption><b>Jai</b><span>Consultant · StoryMining workshop, Dec 2026</span></figcaption></figure>
     </div>
   </div>
 </section>
