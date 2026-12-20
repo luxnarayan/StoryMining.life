@@ -49,7 +49,7 @@
     ['place', 'Describe a room you can still walk through in your head.'],
     ['animal', 'When did you push your body further than you thought it could go?'],
     ['thing', 'What did you make or fix with your own hands?'],
-    ['name', 'When did you first get called something new: boss, captain, mum, dad?'],
+    ['name', 'When did you first get called something new: boss, captain, mom, dad?'],
     ['place', 'Where were you when news reached you that changed things?'],
     ['animal', 'When did your nerves get the better of you?'],
     ['thing', 'What game, toy or gadget took over a whole year of your life?'],
@@ -58,7 +58,7 @@
     ['animal', 'What’s a meal you still remember, and who was at the table?'],
     ['thing', 'What’s something you lost that you still think about?']
   ];
-  // Examples for demo mode. Made up for illustration, labelled as examples on screen.
+  // Examples for demo mode. Made up for illustration, labeled as examples on screen.
   var EXAMPLES = [
     { label: 'Moving at nine',
       text: 'We moved to a new city when I was nine.',

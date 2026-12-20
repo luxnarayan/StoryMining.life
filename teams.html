@@ -9,7 +9,7 @@
 <meta property="og:description" content="Most storytelling training teaches people how to tell a story. StoryMining starts a step earlier, with finding the right one.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://storymining.life/teams.html">
-<meta property="og:image" content="https://storymining.life/og.png">
+<meta property="og:image" content="https://storymining.life/og-teams.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -173,6 +173,7 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 .mailf label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:#4a4134}
 .mailf fieldset label{flex-direction:row;align-items:center;gap:6px;font-weight:500;color:var(--ink)}
 .mailf .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:0 0 12px}
+@media (max-width:600px){.mailf .row{grid-template-columns:minmax(0,1fr)}}
 .mailf .wide{margin:0 0 12px}
 .mailf input:not([type=radio]),.mailf select,.mailf textarea{font:400 16px/1.45 var(--sans);padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%}
 .mailf textarea{font-size:15px;resize:vertical}
@@ -219,7 +220,7 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
     <div>
     <p class="lbl">For teams</p>
     <h1>Build a team that finds the right stories, and tells them.</h1>
-    <p class="lead">Most storytelling training teaches people how to tell a story. StoryMining starts a step earlier, with finding the right one. In one live session, everyone digs through the places and roles of their own life for moments worth telling, then shapes them for pitches, all-hands and sprint reviews. A year of practice keeps the muscle strong, until a good story is simply how your team talks.</p>
+    <p class="lead">Most storytelling training teaches people how to tell a story. StoryMining starts a step earlier, with finding the right one. In one live session, everyone digs into their own life for moments worth telling, then shapes them for pitches, all-hands and sprint reviews. A year of practice keeps the muscle strong, until a good story is simply how your team talks.</p>
     <p class="fmt">One hour to a half-day. In the office, on Zoom or Teams, or hybrid, with everyone on one live board.</p>
     <div class="t-cta"><a class="pill" href="https://tidycal.com/lux/30min">Book a 30-minute call</a></div>
     </div>
@@ -278,7 +279,7 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 <section class="s alt">
   <div class="wrap">
     <p class="lbl">The session</p>
-    <h2>A method, practised live.</h2>
+    <h2>A method, practiced live.</h2>
     <p class="lead">Everyone maps the places and roles of their own life, mines them for moments, and shapes the best ones into stories they can tell at work. They train side by side, so the team learns about each other while it builds the muscle.</p>
     <ol class="mstrip">
       <li><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#9a6b12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="#C9962B" stroke="none"/></svg></div><b><i>1</i>Map</b><span>Map your places and roles</span></li>
@@ -348,7 +349,7 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 
 <section class="s">
   <div class="wrap">
-    <h2>A skill for life, and a year to practise it.</h2>
+    <h2>A skill for life, and a year to practice it.</h2>
     <p class="lead">Everyone who joins gets a year of StoryMining Premium: the app to capture and sharpen their stories, and a seat at Lux's open live sessions, held at least once a month.</p>
     <ol class="mstrip ystrip">
       <li><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#9a6b12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5" fill="#F6D77A"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15.5 14.2c2.9.3 5.5 2.5 5.5 5.8"/></svg></div><b>Day 1</b><span>The live session, with the whole team</span></li>
@@ -463,7 +464,7 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
     var fm=P[$('mFmt').value], cost=fm[$('mWhere').value];
     var why=$('mWhy').value; $('mOtherW').hidden=why!=='other'; if(why==='other') why=v('mOther','I think it would do us good');
     var hi='Hi'+(name?' '+name:'')+',';
-    var what='It\'s a '+fm.len+' session where everyone finds a story from their own life and tells it to the team. It works in the office and on Zoom together, so the people at home take part as fully as the people in the room.';
+    var what='It\'s a '+fm.len+' live session where everyone digs into their own life for stories worth telling, then shapes them for pitches, all-hands and sprint reviews. It works in the office, on Zoom or Teams, or hybrid. Everyone also gets a free year of StoryMining Premium ($100 a person on its own).';
     var lux='Lux Narayan runs it himself, and he\'s good. His TED talk has 2M+ views, he wrote the book the method comes from, he\'s a comedian, and he co-founded StreamAlive, which has been the #1 featured app in Zoom\'s employee engagement category. The session runs on it.';
     var link='Details: https://storymining.life/teams';
     var subj, body;
