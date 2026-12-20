@@ -141,7 +141,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
 footer .w1{display:block;margin-right:auto;line-height:1.6}footer .w1 .blocks{display:inline-flex;vertical-align:middle;margin-right:10px}
 footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:underline}
-.quotes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin:8px 0 0}
+.quotes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin:32px 0 0}
 .q{grid-column:span 2;margin:0;display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:20px;background:var(--card);border:1.5px solid var(--line)}
 .q.big{grid-column:span 3;border-left:6px solid var(--gold)}
 .q blockquote{margin:0;font:500 19px/1.4 var(--serif);color:var(--ink)}.q.big blockquote{font-size:clamp(21px,.8vw + 15px,26px)}
@@ -161,6 +161,11 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 .gems{gap:8px;margin-top:24px}
 .gem{padding:10px 6px;gap:4px}.gem svg.c{max-width:80px}.gem b{font-size:16px}
 }
+.pq{margin:40px 0 0;max-width:760px;padding:4px 0 4px 22px;border-left:4px solid var(--gold)}
+.pq blockquote{margin:0;font:500 clamp(22px,.9vw + 16px,28px)/1.35 var(--serif);color:var(--ink)}
+.pq figcaption{margin-top:10px;font-size:14px;line-height:1.45;color:var(--dim)}.pq figcaption b{color:var(--ink)}
+@media (max-width:600px){.pq{margin-top:28px;padding-left:16px;border-left-width:3px}.pq blockquote{font-size:20px}}
+.pq-tight{margin:24px 0 8px}
 </style>
 </head>
 <body id="top">
@@ -195,19 +200,7 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
     <p class="lbl">Why it matters</p>
     <h2>Think of the last all-hands you still remember.</h2>
     <p class="lead">Someone told a story. That's what stayed with you, long after the slides.</p>
-  </div>
-</section>
-
-<section class="s" id="proof">
-  <div class="wrap">
-    <p class="lbl">What people say</p>
-    <div class="quotes">
-      <figure class="q big"><blockquote>&ldquo;I produce tons of webinars a year, and Lux's was the only one where the chat outran the speaker.&rdquo;</blockquote><figcaption><b>Sandra Masters</b><span>Webinar Producer, Training Magazine</span></figcaption></figure>
-      <figure class="q big"><blockquote>&ldquo;He got every student involved — even the ones who'd rather listen than speak — by weaving in quizzes and quick questions that kept the whole room glued to the screen.&rdquo;</blockquote><figcaption><b>Prof. Sanjay Verma</b><span>IIM Ahmedabad</span></figcaption></figure>
-      <figure class="q"><blockquote>&ldquo;I believe all of us have stories as humans and our stories shape us and our experiences. There is an art of discovering and polishing those, and Lux teaches exactly both.&rdquo;</blockquote><figcaption><b>Nav</b><span>Product Manager, Blue Cross · StoryMining workshop, Dec 2026</span></figcaption></figure>
-      <figure class="q"><blockquote>&ldquo;Lux is awesome. The course and the platform are well thought out and structured.&rdquo;</blockquote><figcaption><b>Rama</b><span>Engineer, space company · StoryMining workshop, Dec 2026</span></figcaption></figure>
-      <figure class="q"><blockquote>&ldquo;What makes it stand out is… how it blends tech tools with practical storytelling techniques.&rdquo;</blockquote><figcaption><b>Jai</b><span>Consultant · StoryMining workshop, Dec 2026</span></figcaption></figure>
-    </div>
+    <figure class="pq"><blockquote>&ldquo;I believe all of us have stories as humans and our stories shape us and our experiences. There is an art of discovering and polishing those, and Lux teaches exactly both.&rdquo;</blockquote><figcaption><b>Nav</b> · Product Manager, Blue Cross · StoryMining workshop, Dec 2026</figcaption></figure>
   </div>
 </section>
 
@@ -222,6 +215,7 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
       <div class="step"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4.5-1L19 8.5 15.5 5 5 15.5Z"/><path d="M13.5 7 17 10.5"/></svg></span><span class="n">04</span><b>Polish it</b><p>In your own words. It never adds a line.</p></div>
       <div class="step"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4Z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><span class="n">05</span><b>Use it</b><p>A pitch, an all-hands, a LinkedIn post? It finds the story that fits.</p></div>
     </div>
+    <figure class="pq"><blockquote>&ldquo;What makes it stand out is… how it blends tech tools with practical storytelling techniques.&rdquo;</blockquote><figcaption><b>Jai</b> · Consultant · StoryMining workshop, Dec 2026</figcaption></figure>
   </div>
 </section>
 
@@ -243,6 +237,7 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
   <div class="wrap">
     <p class="lbl">Starting January</p>
     <h2>Live with Lux, most Sundays.</h2>
+    <figure class="pq pq-tight"><blockquote>&ldquo;Lux is awesome. The course and the platform are well thought out and structured.&rdquo;</blockquote><figcaption><b>Rama</b> · Engineer, space company · StoryMining workshop, Dec 2026</figcaption></figure>
     <div class="ws">
       <div class="w"><span class="meta">$0</span><h3>Free</h3><ul class="inc"><li>The app</li><li>The newsletter</li><li>Live at 11 on Substack</li><li><a href="https://maven.com/lux-narayan#lightning-lessons">Lightning lesson on Maven</a></li></ul><a class="go" href="#app">Get the newsletter →</a></div>
       <div class="w hi"><span class="meta">$10 a month or $100 a year</span><h3>Premium</h3><ul class="inc"><li>Everything in Free</li><li>The full app, from January</li><li>Members' Zoom: I shape your story live</li></ul><a class="go" href="https://npat.substack.com/subscribe">Join on Substack →</a></div>
@@ -286,6 +281,10 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
       <a class="face" href="https://geni.us/NPAT"><img src="assets/about-book.jpg" alt="The book Name, Place, Animal, Thing" loading="lazy" width="640" height="480"><b>The book</b><span>Name, Place, Animal, Thing, where StoryMining started.</span></a>
     </div>
     <p class="credit">TED photo: Ryan Lash</p>
+    <div class="quotes">
+      <figure class="q big"><blockquote>&ldquo;I produce tons of webinars a year, and Lux's was the only one where the chat outran the speaker.&rdquo;</blockquote><figcaption><b>Sandra Masters</b><span>Webinar Producer, Training Magazine</span></figcaption></figure>
+      <figure class="q big"><blockquote>&ldquo;He got every student involved — even the ones who'd rather listen than speak — by weaving in quizzes and quick questions that kept the whole room glued to the screen.&rdquo;</blockquote><figcaption><b>Prof. Sanjay Verma</b><span>IIM Ahmedabad</span></figcaption></figure>
+    </div>
   </div>
 </section>
 </main>
