@@ -130,6 +130,13 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 @media (max-width:700px){.mstrip{grid-template-columns:1fr;gap:10px;margin-top:24px}.mstrip li{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;row-gap:2px;align-items:center;padding:12px 14px}.mstrip .ic{width:44px;height:44px;grid-row:span 2}.mstrip .ic svg{width:24px;height:24px}.mstrip b{font-size:19px}}
 .mapfig{margin:16px 0 0;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px 18px 14px}.mapfig svg{display:block;width:100%;height:auto}.mapfig figcaption{margin:10px 0 0;font-size:14px;line-height:1.5;color:var(--dim)}
 @media (max-width:700px){.mapfig{padding:12px 10px 10px;margin-top:10px}.mapfig figcaption{font-size:13px}.mapfig text{font-size:27px}}
+.pair-b{border-radius:20px;padding:clamp(22px,2.4vw,34px)}
+.pair-b:first-child{background:transparent;border:1.5px dashed var(--line)}.pair-b:first-child h2{color:#8f8676}.pair-b:first-child .lead{color:#9a9384}
+.pair-b:last-child{background:#FFF6DA;border:1.5px solid color-mix(in srgb,var(--gold) 45%,#fff);border-left:6px solid var(--gold);box-shadow:0 10px 30px -18px rgba(154,107,18,.45)}
+@media (max-width:800px){.pair{gap:0}.pair-b:last-child{position:relative;margin-top:34px}.pair-b:last-child::before{content:"";position:absolute;left:50%;top:-24px;width:2px;height:14px;background:var(--gold);transform:translateX(-50%)}}
+.qdots{display:none}
+@media (max-width:900px){.quotes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:none;margin-right:-20px;padding-right:20px}.quotes::-webkit-scrollbar{display:none}.quotes .q.big{flex:0 0 86%;scroll-snap-align:start}
+.qdots{display:flex;justify-content:center;gap:8px;margin:12px 0 0}.qdots span{width:8px;height:8px;border-radius:50%;background:var(--line);transition:background .2s}.qdots span.on{background:var(--gold)}}
 .t-hero h1{font-size:clamp(40px,3.2vw + 20px,68px);letter-spacing:-.01em;max-width:none;text-wrap:balance}
 @media (max-width:860px){.t-hero h1{max-width:none;text-wrap:pretty}}
 .t-hero .lead{max-width:34em}
@@ -336,6 +343,7 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
       <figure class="q big"><blockquote>&ldquo;I produce tons of webinars a year, and Lux's was the only one where the chat outran the speaker.&rdquo;</blockquote><figcaption><b>Sandra Masters</b><span>Webinar Producer, Training Magazine</span></figcaption></figure>
       <figure class="q big"><blockquote>&ldquo;He got every student involved — even the ones who'd rather listen than speak — by weaving in quizzes and quick questions that kept the whole room glued to the screen.&rdquo;</blockquote><figcaption><b>Prof. Sanjay Verma</b><span>IIM Ahmedabad</span></figcaption></figure>
     </div>
+    <div class="qdots" aria-hidden="true"><span class="on"></span><span></span></div>
   </div>
 </section>
 
@@ -343,6 +351,11 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
   <div class="wrap">
     <h2>A skill for life, and a year to practise it.</h2>
     <p class="lead">Everyone who joins gets a year of StoryMining Premium: the app to capture and sharpen their stories, and a seat at Lux's open live sessions, held at least once a month.</p>
+    <ol class="mstrip ystrip">
+      <li><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#9a6b12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5" fill="#F6D77A"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15.5 14.2c2.9.3 5.5 2.5 5.5 5.8"/></svg></div><b>Day 1</b><span>The live session, with the whole team</span></li>
+      <li><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#9a6b12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 7.5l1.2 2.4 2.6.4-1.9 1.8.5 2.6-2.4-1.3-2.4 1.3.5-2.6-1.9-1.8 2.6-.4z" fill="#F6D77A"/><path d="M10.5 18.5h3"/></svg></div><b>All year</b><span>The StoryMining Premium app, to capture and sharpen stories</span></li>
+      <li><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#9a6b12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><circle cx="12" cy="15" r="2.6" fill="#F6D77A"/></svg></div><b>Every month</b><span>Live sessions with Lux</span></li>
+    </ol>
     <figure class="pq"><blockquote>&ldquo;What makes it stand out is… how it blends tech tools with practical storytelling techniques.&rdquo;</blockquote><figcaption><b>Jai</b> · Consultant · StoryMining workshop, Dec 2026</figcaption></figure>
   </div>
 </section>
@@ -477,6 +490,10 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
     if(navigator.clipboard) navigator.clipboard.writeText(t).then(done,function(){$('mOut').select();document.execCommand('copy');done()}); else {$('mOut').select();document.execCommand('copy');done()}
   });
 })();
+</script>
+<script>
+(function(){var q=document.querySelector('.quotes'),d=document.querySelectorAll('.qdots span');if(!q||!d.length)return;
+q.addEventListener('scroll',function(){var i=q.scrollLeft>(q.scrollWidth-q.clientWidth)/2?1:0;d.forEach(function(e,k){e.classList.toggle('on',k===i)});},{passive:true});})();
 </script>
 </body>
 </html>
