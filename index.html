@@ -147,6 +147,20 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 .q blockquote{margin:0;font:500 19px/1.4 var(--serif);color:var(--ink)}.q.big blockquote{font-size:clamp(21px,.8vw + 15px,26px)}
 .q figcaption{margin-top:auto;font-size:14px;line-height:1.4;color:var(--dim)}.q figcaption b{display:block;color:var(--ink);font-size:15px}
 @media (max-width:900px){.quotes{grid-template-columns:minmax(0,1fr)}.q,.q.big{grid-column:auto}}
+/* phone: keep the method sections compact */
+@media (max-width:560px){
+.sides{gap:10px;margin-top:24px}
+.side{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;align-items:center;padding:12px 14px;border-top-width:1.5px;border-left:6px solid var(--k)}
+.side .blk{grid-row:1/span 2;width:36px;height:36px;font-size:21px}
+.side h3{font-size:21px;margin:0}
+.side .book{font-size:16px;margin:0}
+.steps{gap:10px;margin-top:24px}
+.step{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;align-items:center;padding:12px 14px}
+.step .ic{grid-row:1/span 3;width:40px;height:40px;border-radius:12px;margin:0}.step .ic svg{width:22px;height:22px}
+.step .n,.step b,.step p{grid-column:2}.step b{font-size:20px;margin:0 0 2px}.step p{font-size:14.5px}
+.gems{gap:8px;margin-top:24px}
+.gem{padding:10px 6px;gap:4px}.gem svg.c{max-width:80px}.gem b{font-size:16px}
+}
 </style>
 </head>
 <body id="top">
