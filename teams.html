@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>StoryMining for teams: people connect over stories</title>
-<meta name="description" content="A live StoryMining session for your team, from one hour to a half-day, in the office and on Zoom together. Everyone finds a story from their own life, and the team gets to know each other again. Led by Lux Narayan.">
-<meta property="og:title" content="StoryMining for teams: people connect over stories">
-<meta property="og:description" content="A live session where your team finds the stories it never had time to tell each other, from one hour to a half-day.">
+<title>StoryMining for teams: build a team that tells stories</title>
+<meta name="description" content="Storytelling is a muscle. A live StoryMining session wakes it up in everyone on your team, and a year of practice keeps it strong. One hour to a half-day, in the office and on Zoom. Led by Lux Narayan.">
+<meta property="og:title" content="StoryMining for teams: build a team that tells stories">
+<meta property="og:description" content="Storytelling is a muscle. One live session wakes it up in everyone on your team, and a year of practice keeps it strong.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://storymining.life/teams.html">
 <meta property="og:image" content="https://storymining.life/og.png">
@@ -64,18 +64,6 @@ section.s{padding:clamp(56px,7vw,100px) 0;border-top:1px solid var(--line)}
 section.alt{background:var(--paper-2)}
 .s h2{font-size:clamp(34px,2.4vw + 20px,54px);max-width:780px}
 .s .lead{margin:16px 0 0}
-/* how it works */
-.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:40px 0 0;counter-reset:st}
-.step{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px}
-.step b{display:block;font:600 23px/1.15 var(--serif);margin:6px 0 6px}
-.step p{margin:0;font-size:15px;line-height:1.5;color:#4a4134}
-.step .ic{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;color:#fff;margin:0 0 14px;background:var(--gold-d);box-shadow:0 3px 0 rgba(0,0,0,.14);transform:rotate(-3deg)}.step .ic svg{width:30px;height:30px}
-.step:nth-child(1) .ic{background:#F5A623;transform:rotate(-4deg)}.step:nth-child(2) .ic{background:#2E9B4E;transform:rotate(3deg)}.step:nth-child(3) .ic{background:#7B5BD6;transform:rotate(-2deg)}.step:nth-child(4) .ic{background:#E63E34;transform:rotate(4deg)}.step:nth-child(5) .ic{background:var(--ink);transform:rotate(-3deg)}
-.step .n{font-size:12px;font-weight:800;color:var(--gold-d);letter-spacing:.08em}
-.step .ic{width:46px;height:46px;border-radius:14px;margin-bottom:12px}.step .ic svg{width:24px;height:24px}
-@media (max-width:600px){.step{display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:14px;align-items:start;padding:16px}.step .ic{grid-row:1/span 3;width:42px;height:42px;border-radius:12px;margin:2px 0 0}.step .ic svg{width:22px;height:22px}.step .n,.step b,.step p{grid-column:2}.step b{margin:2px 0 4px;font-size:22px}}
-@media (max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.steps{grid-template-columns:1fr}}
 /* four sides */
 .sides{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:40px 0 0}
 .side{border-radius:18px;padding:18px;background:var(--card);border:1.5px solid var(--line);border-top:6px solid var(--k)}
@@ -134,8 +122,6 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 .t-hero{padding:clamp(48px,7vw,96px) 0 clamp(40px,6vw,72px)}
 .t-hero h1{font-size:clamp(40px,3.2vw + 20px,68px);letter-spacing:-.01em;max-width:16ch}
 .t-hero .lead{max-width:34em}
-.steps{grid-template-columns:repeat(4,minmax(0,1fr))}@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:600px){.steps{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:28px}}
 .t-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:clamp(28px,5vw,64px);align-items:center}
 .t-art{margin:0}.t-art svg{display:block;width:100%;height:auto}
 @media (max-width:900px){.t-two{grid-template-columns:minmax(0,1fr)}.t-art{max-width:420px}}
@@ -176,6 +162,9 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 .mbtn{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}.mbtn button{border:0;cursor:pointer;font-family:var(--sans)}
 #mDone{font-size:14px;color:#2E9B4E;font-weight:700}
 .mailf [hidden]{display:none}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}.pair-b h2{font-size:clamp(30px,1.8vw + 18px,44px)}.pair-b:first-child .lead{color:var(--dim)}
+@media (max-width:800px){.pair{grid-template-columns:minmax(0,1fr)}}
+.howline{margin:20px 0 0;max-width:620px;font-size:15px;line-height:1.55;color:var(--dim)}
 </style>
 </head>
 <body id="top">
@@ -196,8 +185,8 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
   <div class="wrap t-two">
     <div>
     <p class="lbl">For teams</p>
-    <h1>People connect over stories.</h1>
-    <p class="lead">A live session where your team finds the stories it never had time to tell each other, from one hour to a half-day. In the office and on Zoom, everyone in the same room.</p>
+    <h1>Build a team that tells stories.</h1>
+    <p class="lead">Storytelling is a muscle. One live session wakes it up in everyone on your team, and a year of practice keeps it strong, until a good story is simply how your team talks: in pitches, intros and meetings. One hour to a half-day, in the office and on Zoom.</p>
     <div class="t-cta"><a class="pill" href="https://tidycal.com/lux/30min">Book a conversation</a></div>
     </div>
     <figure class="t-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none"><g transform="translate(20 40) rotate(-3)"><rect width="132" height="96" rx="14" fill="#fff" stroke="#e6dcc8" stroke-width="2"/><circle cx="26" cy="28" r="12" fill="#F5A623"/><rect x="46" y="20" width="62" height="8" rx="4" fill="#e6dcc8"/><rect x="46" y="34" width="40" height="6" rx="3" fill="#efe7d6"/><text x="16" y="76" font-family="Caveat, cursive" font-size="24" fill="#2B2316">Lagos</text></g><g transform="translate(170 20) rotate(2)"><rect width="132" height="96" rx="14" fill="#fff" stroke="#e6dcc8" stroke-width="2"/><circle cx="26" cy="28" r="12" fill="#2E9B4E"/><rect x="46" y="20" width="62" height="8" rx="4" fill="#e6dcc8"/><rect x="46" y="34" width="40" height="6" rx="3" fill="#efe7d6"/><text x="16" y="76" font-family="Caveat, cursive" font-size="24" fill="#2B2316">Pune</text></g><g transform="translate(320 50) rotate(-2)"><rect width="132" height="96" rx="14" fill="#fff" stroke="#e6dcc8" stroke-width="2"/><circle cx="26" cy="28" r="12" fill="#7B5BD6"/><rect x="46" y="20" width="62" height="8" rx="4" fill="#e6dcc8"/><rect x="46" y="34" width="40" height="6" rx="3" fill="#efe7d6"/><text x="16" y="76" font-family="Caveat, cursive" font-size="24" fill="#2B2316">Ohio</text></g><g transform="translate(40 170) rotate(3)"><rect width="132" height="96" rx="14" fill="#fff" stroke="#e6dcc8" stroke-width="2"/><circle cx="26" cy="28" r="12" fill="#E63E34"/><rect x="46" y="20" width="62" height="8" rx="4" fill="#e6dcc8"/><rect x="46" y="34" width="40" height="6" rx="3" fill="#efe7d6"/><text x="16" y="76" font-family="Caveat, cursive" font-size="24" fill="#2B2316">Lisbon</text></g><g transform="translate(190 150) rotate(-1)"><rect width="132" height="96" rx="14" fill="#fff" stroke="#e6dcc8" stroke-width="2"/><circle cx="26" cy="28" r="12" fill="#F5A623"/><rect x="46" y="20" width="62" height="8" rx="4" fill="#e6dcc8"/><rect x="46" y="34" width="40" height="6" rx="3" fill="#efe7d6"/><text x="16" y="76" font-family="Caveat, cursive" font-size="24" fill="#2B2316">Madurai</text></g><g transform="translate(330 185) rotate(2)"><rect width="132" height="96" rx="14" fill="#fff" stroke="#e6dcc8" stroke-width="2"/><circle cx="26" cy="28" r="12" fill="#2E9B4E"/><rect x="46" y="20" width="62" height="8" rx="4" fill="#e6dcc8"/><rect x="46" y="34" width="40" height="6" rx="3" fill="#efe7d6"/><text x="16" y="76" font-family="Caveat, cursive" font-size="24" fill="#2B2316">Dubai</text></g><g stroke="#C99A2E" stroke-width="3" stroke-linecap="round"><path d="M462 16l10-10M466 34h12M450 6V-4"/></g></svg></figure>
@@ -238,29 +227,25 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
 
 <section class="s">
   <div class="wrap">
-    <p class="lbl">The session</p>
-    <h2>What happens in the room</h2>
-    <div class="steps">
-      <div class="step"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z"/><path d="M9 4v13.5M15 6.5V20"/></svg></span><span class="n">01</span><b>One prompt</b><p>Everyone gets the same prompt at the same moment, in the room or at home.</p></div>
-      <div class="step"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 4.2c4.2-1.6 8.8-.6 11.3 1.9s3.5 7.1 1.9 11.3"/><path d="M3.5 20.5 15.5 8.5"/></svg></span><span class="n">02</span><b>Answers land together</b><p>On one live board, so the room reacts to each other.</p></div>
-      <div class="step"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18" stroke-dasharray="2 2.5" opacity=".55"/><path d="M3 9c4 0 5 9 9 9s5-14 9-14"/></svg></span><span class="n">03</span><b>Ask each other</b><p>Pairs take turns asking the app's follow-up questions.</p></div>
-      <div class="step"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4Z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><span class="n">04</span><b>The team board</b><p>Each person picks the stories they're happy to share onto one board. Everyone's stories stay theirs.</p></div>
+    <div class="pair">
+      <div class="pair-b">
+        <h2>You've run the icebreaker.</h2>
+        <p class="lead">Two truths and a lie, a fun fact, polite laughter. By lunch nobody remembers a thing.</p>
+      </div>
+      <div class="pair-b">
+        <h2>Then someone tells a real story.</h2>
+        <p class="lead">A first job, a move, a mistake, and the whole room leans in. You can't schedule that moment. Put people on the spot and they go blank, or reach for the same safe story.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="s" id="lux">
+<section class="s alt">
   <div class="wrap">
-    <p class="lbl">Who runs it</p>
-    <h2>Led by Lux Narayan.</h2>
-    <p class="lead">He co-founded StreamAlive, which has been the #1 featured app in Zoom's employee engagement, education and AI categories. Every session runs on it, so the people at home take part as fully as the people in the room.</p>
-    <div class="faces">
-      <a class="face" href="https://luxnarayan.com"><img src="assets/about-lux.jpg" alt="Lux Narayan" loading="lazy" width="640" height="480"><b>StreamAlive</b><span>Co-founder. #1 featured in Zoom's employee engagement category.</span></a>
-      <a class="face" href="https://www.ted.com/talks/lux_narayan_what_i_learned_from_2_000_obituaries"><img src="assets/about-ted.jpg" alt="Lux on the TED stage" loading="lazy" width="640" height="480"><b>TED</b><span>What 2,000 obituaries taught him. 2M+ views.</span></a>
-      <a class="face" href="https://www.youtube.com/watch?v=nMrwt_ZaDq4"><img src="assets/about-cellar.jpg" alt="Lux on stage at the Comedy Cellar" loading="lazy" width="640" height="480"><b>Comedian</b><span>Years on stage, and now Roomwork: crowd work with the whole crowd.</span></a>
-      <a class="face" href="https://geni.us/NPAT"><img src="assets/about-book.jpg" alt="The book Name, Place, Animal, Thing" loading="lazy" width="640" height="480"><b>The book</b><span>Name, Place, Animal, Thing, where the method comes from.</span></a>
-    </div>
-    <p class="credit">TED photo: Ryan Lash</p>
+    <p class="lbl">The session</p>
+    <h2>A method, practised live.</h2>
+    <p class="lead">Everyone maps the places and roles of their own life, mines them for moments, and shapes the best ones into stories they can tell at work. They train side by side, so the team learns about each other while it builds the muscle.</p>
+    <p class="howline">One prompt, answers on one live board, pairs asking each other, then a shared board of the stories people choose to share. Everyone's stories stay theirs.</p>
   </div>
 </section>
 
@@ -301,16 +286,37 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
   </div>
 </section>
 
+<section class="s alt" id="lux">
+  <div class="wrap">
+    <p class="lbl">Who runs it</p>
+    <h2>Led by Lux Narayan.</h2>
+    <p class="lead">He co-founded StreamAlive, which has been the #1 featured app in Zoom's employee engagement, education and AI categories. Every session runs on it, so the people at home take part as fully as the people in the room.</p>
+    <div class="faces">
+      <a class="face" href="https://luxnarayan.com"><img src="assets/about-lux.jpg" alt="Lux Narayan" loading="lazy" width="640" height="480"><b>StreamAlive</b><span>Co-founder. #1 featured in Zoom's employee engagement category.</span></a>
+      <a class="face" href="https://www.ted.com/talks/lux_narayan_what_i_learned_from_2_000_obituaries"><img src="assets/about-ted.jpg" alt="Lux on the TED stage" loading="lazy" width="640" height="480"><b>TED</b><span>What 2,000 obituaries taught him. 2M+ views.</span></a>
+      <a class="face" href="https://www.youtube.com/watch?v=nMrwt_ZaDq4"><img src="assets/about-cellar.jpg" alt="Lux on stage at the Comedy Cellar" loading="lazy" width="640" height="480"><b>Comedian</b><span>Years on stage, and now Roomwork: crowd work with the whole crowd.</span></a>
+      <a class="face" href="https://geni.us/NPAT"><img src="assets/about-book.jpg" alt="The book Name, Place, Animal, Thing" loading="lazy" width="640" height="480"><b>The book</b><span>Name, Place, Animal, Thing, where the method comes from.</span></a>
+    </div>
+    <p class="credit">TED photo: Ryan Lash</p>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap">
+    <h2>A skill for life, and a year to practise it.</h2>
+    <p class="lead">Everyone who joins gets a year of StoryMining Premium: the app to capture and sharpen their stories, and a seat at Lux's open live sessions, held at least once a month.</p>
+  </div>
+</section>
+
 <section class="s alt">
   <div class="wrap">
     <p class="lbl">Formats</p>
     <h2>Pick the size of your team.</h2>
     <div class="ws">
-      <div class="w"><span class="meta">60 minutes · up to 15 people</span><h3>Team session</h3><p>One team, one live board, a story from everyone.</p><span class="price">$1,500<small>Teams in India: ₹60,000</small></span><span class="incl">Includes a year of Premium for everyone in the room.</span></div>
-      <div class="w"><span class="meta">90 minutes · 16 to 40 people</span><h3>Department session</h3><p>Several teams, mixed into new pairs.</p><span class="price">$3,000<small>Teams in India: ₹1,20,000</small></span><span class="incl">Includes a year of Premium for everyone in the room.</span></div>
-      <div class="w"><span class="meta">Half-day</span><h3>The full workshop</h3><p>The team round, then deeper stories. For client-facing teams, the second half is <a href="#clients">client stories</a>.</p><span class="price">From $5,000<small>Teams in India: from ₹2,00,000</small></span><span class="incl">Includes a year of Premium for everyone in the room.</span></div>
+      <div class="w"><span class="meta">60 minutes · up to 15 people</span><h3>Team session</h3><p>One team, one live board, a story from everyone.</p><span class="price">$1,500<small>Teams in India: ₹60,000</small></span><span class="incl">Includes a year of StoryMining Premium for everyone in the room.</span></div>
+      <div class="w"><span class="meta">90 minutes · 16 to 40 people</span><h3>Department session</h3><p>Several teams, mixed into new pairs.</p><span class="price">$3,000<small>Teams in India: ₹1,20,000</small></span><span class="incl">Includes a year of StoryMining Premium for everyone in the room.</span></div>
+      <div class="w"><span class="meta">Half-day</span><h3>The full workshop</h3><p>The team round, then deeper stories. For client-facing teams, the second half is <a href="#clients">client stories</a>.</p><span class="price">From $5,000<small>Teams in India: from ₹2,00,000</small></span><span class="incl">Includes a year of StoryMining Premium for everyone in the room.</span></div>
     </div>
-    <div class="keeps"><h3>A skill for life, and a year to practise it</h3><p>Everyone who joins gets a year of StoryMining Premium: the app to capture and sharpen their stories, and a seat at Lux's open live sessions, held at least once a month.</p></div>
     <p class="founding"><b>Founding offer:</b> the first 5 teams get the team session for $1,000 (₹40,000 in India).</p>
     <p class="origin">Curious where the method comes from? <a href="https://npat.life">Explore the world of Name, Place, Animal, Thing</a></p>
     <details class="mail" id="email">
