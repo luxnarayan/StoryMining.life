@@ -120,6 +120,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
 footer .w1{display:block;margin-right:auto;line-height:1.6}footer .w1 .blocks{display:inline-flex;vertical-align:middle;margin-right:10px}
 footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:underline}
 .t-hero{padding:clamp(48px,7vw,96px) 0 clamp(40px,6vw,72px)}
+.mstrip{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mstrip li{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.mstrip .ic{width:48px;height:48px;border-radius:14px;background:#FFF6DA;display:grid;place-items:center}
+.mstrip .ic svg{width:28px;height:28px}
+.mstrip b{display:block;font:600 22px/1.15 var(--serif)}
+.mstrip b i{font:700 12px/1 var(--sans);font-style:normal;letter-spacing:.1em;color:var(--gold-d);margin-right:8px;vertical-align:3px}
+.mstrip span{font-size:15.5px;color:var(--dim);line-height:1.45}
+@media (max-width:700px){.mstrip{grid-template-columns:1fr;gap:10px;margin-top:24px}.mstrip li{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;row-gap:2px;align-items:center;padding:12px 14px}.mstrip .ic{width:44px;height:44px;grid-row:span 2}.mstrip .ic svg{width:24px;height:24px}.mstrip b{font-size:19px}}
 .t-hero h1{font-size:clamp(40px,3.2vw + 20px,68px);letter-spacing:-.01em;max-width:none;text-wrap:balance}
 @media (max-width:860px){.t-hero h1{max-width:none;text-wrap:pretty}}
 .t-hero .lead{max-width:34em}
@@ -262,6 +270,11 @@ footer a{text-decoration:none;font-weight:600}footer a:hover{text-decoration:und
     <p class="lbl">The session</p>
     <h2>A method, practised live.</h2>
     <p class="lead">Everyone maps the places and roles of their own life, mines them for moments, and shapes the best ones into stories they can tell at work. They train side by side, so the team learns about each other while it builds the muscle.</p>
+    <ol class="mstrip">
+      <li><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#9a6b12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="#C9962B" stroke="none"/></svg></div><b><i>1</i>Map</b><span>Map your places and roles</span></li>
+      <li><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#9a6b12" stroke-width="2" stroke-linejoin="round"><path d="M6 4h12l4 6-10 11L2 10z" fill="#F6D77A"/><path d="M2 10h20M9 4l3 6 3-6M12 10v11"/></svg></div><b><i>2</i>Mine</b><span>Mine them for moments</span></li>
+      <li><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#9a6b12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M7.5 9.5h9M7.5 12.5h6"/></svg></div><b><i>3</i>Shape</b><span>Shape the best into stories</span></li>
+    </ol>
     <p class="howline">One prompt, answers on one live board, pairs asking each other, then a shared board of the stories people choose to share. Everyone's stories stay theirs.</p>
     <figure class="pq"><blockquote>&ldquo;I believe all of us have stories as humans and our stories shape us and our experiences. There is an art of discovering and polishing those, and Lux teaches exactly both.&rdquo;</blockquote><figcaption><b>Nav</b> · Product Manager, Blue Cross · StoryMining workshop, Dec 2026</figcaption></figure>
   </div>
